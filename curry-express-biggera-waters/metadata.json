@@ -1,0 +1,6 @@
+{
+  "name": "Curry Express Biggera Waters",
+  "description": "Premium restaurant website for Curry Express Biggera Waters, serving authentic Bangladeshi, Indian, and Pakistani cuisine on the Gold Coast, Queensland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
